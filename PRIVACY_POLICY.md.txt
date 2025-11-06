@@ -1,0 +1,228 @@
+# Privacy Policy for 5e Creature Codex
+
+**Last Updated:** November 5, 2025
+
+## Introduction
+
+This Privacy Policy explains how the 5e Creature Codex mobile application ("the App", "we", "our") handles user information. We are committed to protecting your privacy and being transparent about our practices.
+
+**Developer:** NamuNinja
+
+**App Name:** 5e Creature Codex
+
+**Contact:** namuninja@gmail.com
+
+## Information Collection and Use
+
+**The 5e Creature Codex app does NOT collect, store, or transmit any personal information about its users.**
+
+We do not require user accounts, login credentials, or any form of registration. You can use the App completely anonymously.
+
+## Data Storage
+
+All data in the App is stored locally on your device using browser LocalStorage technology. This includes:
+
+- Custom creatures you create
+- App preferences and settings
+- Creature ability tracking states (spell slots, legendary actions, etc.)
+
+This data:
+- **Never leaves your device**
+- **Is not transmitted to any servers**
+- **Is not accessible to us or any third parties**
+- **Can be deleted by uninstalling the app or clearing app data**
+
+## Third-Party Services
+
+### Google AdMob
+
+The App uses Google AdMob to display advertisements. AdMob is a third-party advertising service provided by Google LLC.
+
+**AdMob Configuration:**
+- **Non-Personalized Ads Only:** The App is configured to serve non-personalized advertisements
+- **Child-Directed Treatment:** The App is configured with child-directed treatment enabled
+- **Family-Safe Content:** All ads are filtered to show only family-safe, age-appropriate content
+
+**Information AdMob May Collect:**
+
+Google AdMob may collect the following information to serve ads:
+- Device information (device type, operating system, OS version)
+- Ad interaction data (ad views, ad clicks)
+- General geographic location (country or region level, NOT precise GPS location)
+- Internet connection information
+
+**AdMob does NOT collect:**
+- Personal identification information
+- Email addresses
+- Names
+- Phone numbers
+- Precise location data
+- Photos or files
+
+**Google's Privacy Policy:**
+For more information about how Google uses data, please review:
+- Google Privacy Policy: https://policies.google.com/privacy
+- Google AdMob Terms: https://support.google.com/admob/answer/6128543
+
+## Children's Privacy (COPPA Compliance)
+
+**This App is not specifically directed at children under 13 years of age.**
+
+However, we recognize that the App may be used by children who play Dungeons & Dragons (typically ages 10 and older). We take children's privacy seriously:
+
+- ✅ **We do not knowingly collect personal information from children under 13**
+- ✅ **The App is configured with child-directed treatment for advertising**
+- ✅ **All ads are non-personalized and family-safe**
+- ✅ **No user accounts or registration required**
+- ✅ **No social features or chat functionality**
+- ✅ **No sharing of information with third parties (except AdMob for ads)**
+
+If you are a parent or guardian and believe your child has provided us with personal information, please contact us immediately and we will delete any such information.
+
+## EU Users' Rights (GDPR Compliance)
+
+For users in the European Union, under the General Data Protection Regulation (GDPR), you have certain rights regarding personal data. Since we do not collect or process personal data, the following rights are automatically satisfied:
+
+- **Right to Access:** There is no personal data to access
+- **Right to Rectification:** There is no personal data to correct
+- **Right to Erasure:** Uninstalling the app erases all local data
+- **Right to Data Portability:** There is no personal data to export
+- **Right to Object:** There is no data processing to object to
+- **Right to Restrict Processing:** No processing of personal data occurs
+
+**Data Controller:** For AdMob advertising data, Google LLC is the data controller. We are not the data controller for any personal data.
+
+## Information We Do NOT Collect
+
+To be absolutely clear, the App does NOT collect, store, or transmit:
+
+- ❌ Names, email addresses, or contact information
+- ❌ Location data (GPS coordinates)
+- ❌ Photos, videos, or camera access
+- ❌ Microphone or audio recordings
+- ❌ Contacts or phone numbers
+- ❌ Calendar information
+- ❌ Health or fitness data
+- ❌ Financial information or payment details
+- ❌ Browsing history or web activity
+- ❌ Social media information
+- ❌ Any other personal identification information
+
+## Security
+
+Since we do not collect or transmit any personal information, there is minimal security risk. All data stored by the App remains on your device and is protected by your device's security features (lock screen, encryption, etc.).
+
+## Game Content
+
+All creature and spell data in the App is from the Dungeons & Dragons 5th Edition Systems Reference Document (SRD 5.1) and is used under the Open Game License (OGL 1.0a).
+
+This content is provided by Wizards of the Coast LLC and is subject to their terms and conditions.
+
+**The App is not affiliated with, endorsed, sponsored, or specifically approved by Wizards of the Coast LLC.**
+
+## Charitable Commitment
+
+**100% of net ad revenue** from this App is donated to Extra Life, a fundraising program benefiting Children's Miracle Network Hospitals.
+
+Extra Life is a separate organization with its own privacy policy:
+https://www.extra-life.org/index.cfm?fuseaction=cms.page&id=1306
+
+## Changes to This Privacy Policy
+
+We may update this Privacy Policy from time to time. We will notify users of any material changes by:
+- Updating the "Last Updated" date at the top of this policy
+- Posting the new policy in the App
+- Posting the new policy at this URL
+
+We encourage you to review this Privacy Policy periodically.
+
+## Your Consent
+
+By using the App, you consent to this Privacy Policy.
+
+## How to Delete Your Data
+
+Since all data is stored locally on your device, you can delete all App data by:
+
+1. **Uninstalling the App** - This removes all data
+2. **Clearing App Data:**
+   - Android: Settings > Apps > 5e Creature Codex > Storage > Clear Data
+   - iOS: Not applicable (data is removed when app is deleted)
+
+## Third-Party Links
+
+The App contains a link to the Open Game License (OGL) document hosted by Wizards of the Coast. We are not responsible for the privacy practices of external websites.
+
+## Contact Us
+
+If you have any questions or concerns about this Privacy Policy or the App's privacy practices, please contact us:
+
+**Email:** namuninja@gmail.com
+
+**Developer:** NamuNinja
+
+**App:** 5e Creature Codex
+
+## Legal Basis for Processing (GDPR)
+
+We do not process personal data. AdMob processes limited technical data based on:
+- **Legitimate Interest:** To serve non-personalized advertisements
+- **Consent:** Required in EU countries (handled by Google's consent mechanisms)
+
+## Data Retention
+
+**App Data:** Retained locally on your device until you delete it or uninstall the App
+
+**AdMob Data:** Managed by Google LLC according to their data retention policies
+
+## International Data Transfers
+
+Since we do not collect or transmit personal data, there are no international data transfers from the App itself.
+
+AdMob may transfer data internationally as part of Google's advertising network. Google complies with applicable data protection laws for such transfers.
+
+## Disclaimer
+
+This Privacy Policy applies solely to information collected by the 5e Creature Codex app. It does not apply to third-party services, websites, or applications that may be linked from the App.
+
+## Acknowledgment
+
+By downloading, installing, or using the 5e Creature Codex app, you acknowledge that you have read this Privacy Policy and agree to its terms.
+
+---
+
+**Version:** 1.0
+
+**Effective Date:** November 5, 2025
+
+**Last Reviewed:** November 5, 2025
+
+---
+
+## Summary
+
+**In Plain English:**
+
+- 📱 The App stores everything locally on your phone
+- 🚫 We don't collect any personal information about you
+- 🔒 Your data never leaves your device
+- 📺 Ads are shown but they're non-personalized and family-safe
+- 👶 Safe for kids - COPPA and GDPR compliant
+- 🗑️ Delete everything by uninstalling the app
+- ❤️ 100% of ad revenue goes to charity (Extra Life)
+
+**Questions?** Contact us at namuninja@gmail.com
+
+---
+
+*This privacy policy was created to comply with:*
+- *Children's Online Privacy Protection Act (COPPA)*
+- *General Data Protection Regulation (GDPR)*
+- *California Consumer Privacy Act (CCPA)*
+- *Google Play Store Privacy Policy Requirements*
+
+---
+
+**5e Creature Codex**
+*Not affiliated with Wizards of the Coast LLC*
+*Made by NamuNinja • Supporting Extra Life*
